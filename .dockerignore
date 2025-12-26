@@ -1,0 +1,24 @@
+# Version Control
+.git
+.gitignore
+
+# IDE / Editor
+.vscode
+.idea
+*.swp
+*.swo
+
+# Build Artifacts
+bin/
+obj/
+*.o
+
+# Logs and Data
+*.log
+logs/
+server_log.txt
+accounts.txt
+
+# Docker
+docker-compose.yml
+README_DOCKER.md

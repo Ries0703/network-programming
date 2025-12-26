@@ -1,0 +1,8 @@
+services:
+  app:
+    build: .
+    image: carogame
+    container_name: carogame_demo
+    stdin_open: true # Equivalent to -i
+    tty: true        # Equivalent to -t
+    command: ["./start_demo.sh"]

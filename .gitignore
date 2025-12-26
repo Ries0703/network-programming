@@ -1,0 +1,6 @@
+# Ignore build output
+.agent/
+bin/
+obj/
+*.txt
+defense_guide.md
